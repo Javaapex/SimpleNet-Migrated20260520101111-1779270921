@@ -1,7 +1,7 @@
 package com.github.simplenet;/*
  * MIT License
  *
- * Copyright (c) 2020 Jacob Glickman
+ * Copyright (c) 2020
  *
  * Permission is hereby granted, free of charge, to any person obtaining a copy
  * of this software and associated documentation files (the "Software"), to deal
@@ -29,9 +29,9 @@ import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 
-import javax.crypto.Cipher;
-import javax.crypto.spec.IvParameterSpec;
-import javax.crypto.spec.SecretKeySpec;
+import jakarta.crypto.Cipher;
+import jakarta.crypto.spec.IvParameterSpec;
+import jakarta.crypto.spec.SecretKeySpec;
 import java.nio.charset.StandardCharsets;
 import java.security.GeneralSecurityException;
 import java.util.concurrent.CountDownLatch;
@@ -52,9 +52,9 @@ final class EncryptionTest {
 
     private final ThreadLocalRandom random = ThreadLocalRandom.current();
 
-    private final byte[] sharedSecret = new byte[16];
+    private final byte[] sharedSecret = new byte[16
 
-    private final byte[] encryptBytes = new byte[128];
+    private final byte[] encryptBytes = new byte[128
 
     private CountDownLatch latch;
 

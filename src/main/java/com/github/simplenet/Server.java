@@ -1,7 +1,7 @@
 /*
  * MIT License
  *
- * Copyright (c) 2020 Jacob Glickman
+ * Copyright (c) 2020
  *
  * Permission is hereby granted, free of charge, to any person obtaining a copy
  * of this software and associated documentation files (the "Software"), to deal
@@ -86,7 +86,7 @@ public class Server extends AbstractReceiver<Consumer<Client>> implements Channe
      * {@code Runtime.getRuntime().availableProcessors() - 2}.
      *
      * @param address The IP address to bind to, whose value can also be {@code "localhost"}.
-     * @param port    The port to bind to, which must be in the range: {@code 0 <= port <= 65535}.
+     * @param port    The port to bind to, which must be in the range: {@code 0 <= port <= 65535
      * @throws IllegalArgumentException If {@code port} is less than 0 or greater than 65535.
      * @throws IllegalStateException    If this server is already running on any address/port.
      * @throws IllegalStateException    If the server is unable to bind to the specified address or port.
@@ -138,6 +138,8 @@ public class Server extends AbstractReceiver<Consumer<Client>> implements Channe
             channel.accept(null, new CompletionHandler<AsynchronousSocketChannel, Void>() {
                 @Override
                 public void completed(AsynchronousSocketChannel channel, Void attachment) {
+        Objects.requireNonNull(attachment, "attachment cannot be null");
+        Objects.requireNonNull(channel, "channel cannot be null");
                     Client client = new Client(channel);
                     connectedClients.add(client);
                     client.postDisconnect(() -> connectedClients.remove(client));
@@ -147,6 +149,7 @@ public class Server extends AbstractReceiver<Consumer<Client>> implements Channe
 
                 @Override
                 public void failed(Throwable t, Void attachment) {
+        Objects.requireNonNull(t, "t cannot be null");
                     LOGGER.debug("An exception occurred when accepting a Client!", t);
                 }
             });

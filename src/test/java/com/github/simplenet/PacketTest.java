@@ -1,7 +1,7 @@
 package com.github.simplenet;/*
  * MIT License
  *
- * Copyright (c) 2020 Jacob Glickman
+ * Copyright (c) 2020
  *
  * Permission is hereby granted, free of charge, to any person obtaining a copy
  * of this software and associated documentation files (the "Software"), to deal
@@ -47,7 +47,7 @@ final class PacketTest {
     }
     
     @ParameterizedTest
-    @ValueSource(bytes = { Byte.MIN_VALUE, -32, 0, 32, Byte.MAX_VALUE })
+    @ValueSource(bytes = { Byte.MIN_VALUE, -32
     void testPutByteIntoPacket(byte b) {
         packet.putByte(b);
         

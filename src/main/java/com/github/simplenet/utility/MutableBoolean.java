@@ -1,7 +1,7 @@
 /*
  * MIT License
  *
- * Copyright (c) 2020 Jacob Glickman
+ * Copyright (c) 2020
  *
  * Permission is hereby granted, free of charge, to any person obtaining a copy
  * of this software and associated documentation files (the "Software"), to deal
@@ -23,11 +23,13 @@
  */
 package com.github.simplenet.utility;
 
+import java.util.Objects;
+
 /**
  * A wrapper object that represents a mutable, primitive {@code boolean}.
  *
  * @author Jacob G.
- * @since May 21, 2019
+ * @since May 21
  */
 public final class MutableBoolean {
     
@@ -74,6 +76,7 @@ public final class MutableBoolean {
     
     @Override
     public boolean equals(Object o) {
+        Objects.requireNonNull(o, "o cannot be null");
         if (!(o instanceof MutableBoolean)) {
             return false;
         }

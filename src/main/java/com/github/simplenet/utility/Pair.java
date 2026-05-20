@@ -1,7 +1,7 @@
 /*
  * MIT License
  *
- * Copyright (c) 2020 Jacob Glickman
+ * Copyright (c) 2020
  *
  * Permission is hereby granted, free of charge, to any person obtaining a copy
  * of this software and associated documentation files (the "Software"), to deal
@@ -29,7 +29,7 @@ import java.util.Objects;
  * A class that acts as a {@link K}-{@link V} tuple.
  *
  * @author Jacob G.
- * @version October 20, 2019
+ * @version October 20
  */
 public final class Pair<K, V> {
 
@@ -74,6 +74,7 @@ public final class Pair<K, V> {
 
     @Override
     public boolean equals(Object o) {
+        Objects.requireNonNull(o, "o cannot be null");
         if (!(o instanceof Pair<?, ?>)) {
             return false;
         }

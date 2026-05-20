@@ -1,7 +1,7 @@
 /*
  * MIT License
  *
- * Copyright (c) 2020 Jacob Glickman
+ * Copyright (c) 2020
  *
  * Permission is hereby granted, free of charge, to any person obtaining a copy
  * of this software and associated documentation files (the "Software"), to deal
@@ -27,7 +27,7 @@ package com.github.simplenet.utility;
  * A class that holds miscellaneous utility methods.
  *
  * @author Jacob G.
- * @version January 27, 2019
+ * @version January 27
  */
 public final class Utility {
     

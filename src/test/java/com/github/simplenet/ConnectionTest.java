@@ -1,7 +1,7 @@
 package com.github.simplenet;/*
  * MIT License
  *
- * Copyright (c) 2020 Jacob Glickman
+ * Copyright (c) 2020
  *
  * Permission is hereby granted, free of charge, to any person obtaining a copy
  * of this software and associated documentation files (the "Software"), to deal
@@ -36,7 +36,7 @@ final class ConnectionTest {
     
     private static final String HOST = "localhost";
     
-    private static final int PORT = 43594;
+    private static final int PORT = 43594
     
     private Client client;
     

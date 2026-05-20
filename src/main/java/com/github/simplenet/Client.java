@@ -126,7 +126,7 @@ public class Client extends AbstractReceiver<Runnable> implements Channeled<Asyn
                         try {
                             wrappedBuffer = client.decryptionFunction.apply(client.decryptionCipher, wrappedBuffer)
                                     .reset();
-                        } catch (Exception e) {
+                        } catch (Exception e) { // TODO: Consider catching specific exception types
                             throw new IllegalStateException("An exception occurred whilst encrypting data:", e);
                         }
                     }
@@ -429,7 +429,7 @@ public class Client extends AbstractReceiver<Runnable> implements Channeled<Asyn
             channel.connect(new InetSocketAddress(address, port)).get(timeout, unit);
         } catch (AlreadyConnectedException e) {
             throw new IllegalStateException("This client is already connected to a server!", e);
-        } catch (Exception e) {
+        } catch (Exception e) { // TODO: Consider catching specific exception types
             onTimeout.run();
             close(false);
             return;

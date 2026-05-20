@@ -1,7 +1,7 @@
 /*
  * MIT License
  *
- * Copyright (c) 2020 Jacob Glickman
+ * Copyright (c) 2020
  *
  * Permission is hereby granted, free of charge, to any person obtaining a copy
  * of this software and associated documentation files (the "Software"), to deal
@@ -34,7 +34,7 @@ import java.util.function.Consumer;
  * An interface that defines the methods required to read {@code short}s over a network with SimpleNet.
  *
  * @author Jacob G.
- * @version January 21, 2019
+ * @version January 21
  */
 public interface ShortReader extends DataReader {
     
